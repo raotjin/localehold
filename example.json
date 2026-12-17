@@ -1,0 +1,27 @@
+{
+  "entries": 1,
+  "filled": {
+    "fr": 1,
+    "ro": 0
+  },
+  "issues": [
+    {
+      "problem": "placeholder mismatch",
+      "missing": [
+        "{user}"
+      ],
+      "extra": [
+        "{name}"
+      ],
+      "line": 2,
+      "locale": "fr",
+      "key": "hi"
+    },
+    {
+      "problem": "cleared translation",
+      "line": 2,
+      "locale": "ro",
+      "key": "hi"
+    }
+  ]
+}

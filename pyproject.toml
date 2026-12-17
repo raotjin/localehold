@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "localehold"
+description = "Catch lost Roblox translations before uploading a CSV."
+version = "0.1.0"
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+localehold = "localehold:main"
+
+[tool.setuptools]
+py-modules = ["localehold"]
